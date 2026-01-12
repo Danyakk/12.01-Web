@@ -1,0 +1,16 @@
+body 
+{
+    text-align: center;
+}
+img{
+    width: 20%;
+    margin-top: 20px;
+}
+p{
+    width: 300px;
+    margin: auto;
+}
+h2{
+    border-top: 1px solid black;
+    gap: 20px; 
+}

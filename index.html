@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="root"></div>
+    <script type="text/babel">
+        let div = document.getElementById("root");
+        const root = ReactDOM.createRoot(div);
+        root.render(<div>
+            <h1>Limp Bizkit</h1>
+            <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3RIVp2rF5NQlvya5LHdmDD8zmdsPBcxv3mg&s"
+                alt="book"
+            />
+            <p>Фред Дёрст
+                Основной вокал</p>
+            <p>
+                Уэс Борланд
+                Гитара</p>
+            <p>Сэм Риверс
+                Бас
+            </p>
+            <p>Джон Отто
+                Барабанщик
+            </p>
+            <h2>Alboms</h2>
+            <img src="https://img.audiomania.ru/pics/goods/big/limp_bizkit__significant_other_2_lp_180_gr1.jpg" alt="albom"/>
+            <p>Significant Other (1999): Прорывной альбом, закрепивший их статус в ню-металле. Содержит хиты «Nookie» и «Break Stuff».</p>
+             <img src="https://i.discogs.com/Lmw2TDlWQQ-qw4OGVeEmd1XLhKI2h6KI0MGtgGv-9Cs/rs:fit/g:sm/q:40/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1NzQ0/MDYtMTI5MTIyNzc1/OS5qcGVn.jpeg" alt="albom"/>
+            <p>Chocolate Starfish and the Hot Dog Flavored Water (2000): Самый коммерчески успешный альбом группы, разошедшийся миллионным тиражом за первую неделю в США, с треками "Rollin'", "My Way", "My Generation".</p>
+        </div>) 
+    </script>
+</body>
+
+</html>
